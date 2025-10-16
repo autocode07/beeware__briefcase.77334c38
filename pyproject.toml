@@ -109,7 +109,7 @@ dev = [
 # and the docs contribution guide.
 docs = [
     "furo == 2024.8.6",
-    "pyenchant == 3.2.2",
+    "pyenchant == 3.3.0",
     "sphinx == 8.2.3",
     "sphinx_tabs == 3.4.7",
     "sphinx-autobuild == 2024.10.3",
